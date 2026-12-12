@@ -1,0 +1,9 @@
+time,command,commit,solution_sha,outcome
+2026-12-12T12:10:53+07:00,predict A,3e60745,1fa8a54f8b50,373 ký tự
+2026-12-12T12:11:28+07:00,tau,3e60745,1fa8a54f8b50,"lần 1, chọn tau 0.6, eval 5/5, 29 s"
+2026-12-12T12:26:53+07:00,predict B,3e60745,1fa8a54f8b50,347 ký tự
+2026-12-12T12:27:41+07:00,guard,3e60745,1fa8a54f8b50,"lần 1, chọn lane, eval 5/5, 39 s"
+2026-12-12T12:37:14+07:00,predict C,3e60745,1fa8a54f8b50,320 ký tự
+2026-12-12T12:38:59+07:00,stale,3e60745,1fa8a54f8b50,"lần 1, 95 s"
+2026-12-12T12:44:34+07:00,predict E,3e60745,1fa8a54f8b50,508 ký tự
+2026-12-12T12:45:41+07:00,handback,3e60745,1fa8a54f8b50,"lần 1, 25/25 eval tới đích, 56 s"
